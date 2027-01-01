@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-msbuild@v2
+      - name: Restore NuGet packages
+        run: msbuild -t:Restore none.sln
+        if: ${ hashFiles('**/*.sln') != '' }
+      - name: Build (needs the Navisworks API installed on the runner)
+        continue-on-error: true
+        run: msbuild src/ClearanceChecker.Core/ClearanceChecker.Core.csproj /p:Configuration=Release /p:Platform=x64
+      - name: Check project sources
+        shell: pwsh
+        run: python tools/check_sources.py
