@@ -1,0 +1,163 @@
+{
+  "Schema": 1,
+  "Name": "Piping clearances",
+  "Rules": [
+    {
+      "Id": "pipe-steel",
+      "Enabled": true,
+      "A": {
+        "Discipline": "*",
+        "Category": "Pipe",
+        "Spec": "*",
+        "MinSizeMm": null,
+        "MaxSizeMm": null
+      },
+      "B": {
+        "Discipline": "*",
+        "Category": "Steel",
+        "Spec": "*",
+        "MinSizeMm": null,
+        "MaxSizeMm": null
+      },
+      "MinMm": 100
+    },
+    {
+      "Id": "pipe-equipment",
+      "Enabled": true,
+      "A": {
+        "Discipline": "*",
+        "Category": "Pipe",
+        "Spec": "*",
+        "MinSizeMm": null,
+        "MaxSizeMm": null
+      },
+      "B": {
+        "Discipline": "*",
+        "Category": "Equipment",
+        "Spec": "*",
+        "MinSizeMm": null,
+        "MaxSizeMm": null
+      },
+      "MinMm": 150
+    },
+    {
+      "Id": "pipe-pipe",
+      "Enabled": true,
+      "A": {
+        "Discipline": "*",
+        "Category": "Pipe",
+        "Spec": "*",
+        "MinSizeMm": null,
+        "MaxSizeMm": null
+      },
+      "B": {
+        "Discipline": "*",
+        "Category": "Pipe",
+        "Spec": "*",
+        "MinSizeMm": null,
+        "MaxSizeMm": null
+      },
+      "MinMm": 50
+    },
+    {
+      "Id": "pipe-walkway",
+      "Enabled": true,
+      "A": {
+        "Discipline": "*",
+        "Category": "Pipe",
+        "Spec": "*",
+        "MinSizeMm": null,
+        "MaxSizeMm": null
+      },
+      "B": {
+        "Discipline": "*",
+        "Category": "Walkway",
+        "Spec": "*",
+        "MinSizeMm": null,
+        "MaxSizeMm": null
+      },
+      "MinMm": 200
+    }
+  ],
+  "Options": {
+    "ToleranceMm": 1,
+    "MaxPairs": 100000,
+    "Threads": 4,
+    "BatchSize": 64,
+    "MaxTrianglesPerItem": 200000,
+    "GeometryIncludesInsulation": false,
+    "MaxTotalTriangles": 2000000
+  },
+  "Mapping": {
+    "Inherit": true,
+    "NumericLengthUnit": "mm",
+    "Properties": {
+      "discipline": [
+        "Item|Discipline",
+        "Element|Discipline",
+        "AVEVA|DISCIPLINE"
+      ],
+      "category": [
+        "Element|Category",
+        "Item|Category",
+        "AVEVA|TYPE"
+      ],
+      "spec": [
+        "AVEVA|PSPE",
+        "AVEVA|SPREF",
+        "Element|Specification",
+        "Item|Spec"
+      ],
+      "size": [
+        "AVEVA|ABOR",
+        "AVEVA|BORE",
+        "Element|Nominal Diameter",
+        "Item|Nominal Size"
+      ],
+      "insulation": [
+        "AVEVA|ITHK",
+        "Element|Insulation Thickness",
+        "Item|Insulation Thickness"
+      ],
+      "identity": [
+        "Element ID|Value",
+        "Element|Unique Id",
+        "Element|Id",
+        "Item|GUID",
+        "AVEVA|NAME"
+      ]
+    },
+    "Categories": {
+      "Pipe": [
+        "Pipe",
+        "Pipes",
+        "Pipe Fittings",
+        "PIPE",
+        "TUBE",
+        "ELBO",
+        "TEE",
+        "VALV",
+        "REDU"
+      ],
+      "Steel": [
+        "Structural Framing",
+        "Structural Columns",
+        "Steel",
+        "BEAM",
+        "COLUMN"
+      ],
+      "Equipment": [
+        "Mechanical Equipment",
+        "Equipment",
+        "EQUI"
+      ],
+      "Walkway": [
+        "Floors",
+        "Stairs",
+        "Walkway",
+        "WALK"
+      ]
+    },
+    "LengthUnits": {}
+  }
+}

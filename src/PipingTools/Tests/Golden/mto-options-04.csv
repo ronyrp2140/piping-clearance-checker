@@ -1,0 +1,27 @@
+Sr No,Line No,Item,Description,Size,Spec,Qty,Unit
+1,,PIPE SEGMENT,,80mm,B2,0.00,M
+2,,TUBE,,50,A1,0.00,M
+3,,TUBE,,80mm,B2,0.00,M
+4,,TUBE,,150,A1,1.23,M
+5,,TUBI,,80mm,B2,0.00,M
+6,,CAP,,,P3,1,NOS
+7,,COUP,,150,PLAIN-SPEC,1,NOS
+8,,ELBO,A elbow,20,A1,2,NOS
+9,,ELBO,B elbow,20,A1,1,NOS
+10,,ELBO,Z elbow,100,A1,1,NOS
+11,,ELBO,Last,unknown,A1,1,NOS
+12,,FLAN,Separate line case,80,A1,1,NOS
+13,,PCOM,,80mm,B2,2,NOS
+14,,PCOM,,,,1,NOS
+15,,REDU,,150 x 80,A1,1,NOS
+16,,TEE,,150,A1,1,NOS
+17,,UNIO,,150,ROOT,1,NOS
+18,,VALV,'@formula,80,A1,1,NOS
+19,,VALV,'+cmd,80,A1,1,NOS
+20,,VALV,"'=SUM(1,2)",80,A1,1,NOS
+21,,VALV,00123,80,A1,1,NOS
+22,,VALV,-legacy text,80,A1,1,NOS
+23,,VALV,"quote, ""inch""; Ø
+next line",80,A1,1,NOS
+24,,VALV,Gate,100,B2,1,NOS
+,TOTAL,,,,,pipe 1.23 M,

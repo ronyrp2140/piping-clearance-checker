@@ -1,0 +1,35 @@
+Sr No,Line No,Item,Description,Size,Spec,Qty,Unit
+1,a-10,TUBE,,50,A1,0.00,M
+2,a-10,TUBE,,150,A1,1.23,M
+3,a-10,TUBE,,,A1,2.35,M
+4,a-10,COUP,,,PLAIN-SPEC,1,NOS
+5,a-10,ELBO,A elbow,20,A1,2,NOS
+6,a-10,ELBO,B elbow,20,A1,1,NOS
+7,a-10,ELBO,Z elbow,100,A1,1,NOS
+8,a-10,ELBO,Last,unknown,A1,1,NOS
+9,a-10,REDU,RED-CODE,150 x 80,A1,1,NOS
+10,a-10,TEE,TEE-CODE,,A1,1,NOS
+11,a-10,UNIO,,,ROOT,1,NOS
+12,a-10,VALV,'@formula,80,A1,1,NOS
+13,a-10,VALV,'+cmd,80,A1,1,NOS
+14,a-10,VALV,"'=SUM(1,2)",80,A1,1,NOS
+15,a-10,VALV,00123,80,A1,1,NOS
+16,a-10,VALV,-legacy text,80,A1,1,NOS
+17,a-10,VALV,"quote, ""inch""; Ø
+next line",80,A1,1,NOS
+,Subtotal a-10,,,,,15 NOS + 3.58 M,
+,,,,,,,
+18,A-10,FLAN,Separate line case,80,A1,1,NOS
+,Subtotal A-10,,,,,1 NOS + 0.00 M,
+,,,,,,,
+19,fallback-line,CAP,,,P3,1,NOS
+,Subtotal fallback-line,,,,,1 NOS + 0.00 M,
+,,,,,,,
+20,Z-20,PIPE SEGMENT,,,B2,0.70,M
+21,Z-20,TUBE,,,B2,0.50,M
+22,Z-20,TUBI,,,B2,1.20,M
+23,Z-20,PCOM,,,B2,2,NOS
+24,Z-20,VALV,Gate,100,B2,1,NOS
+,Subtotal Z-20,,,,,3 NOS + 2.40 M,
+,,,,,,,
+,TOTAL,,,,,pipe 5.98 M,

@@ -1,0 +1,21 @@
+AVEVA : DESC,Count
+(blank),13
+'+cmd,1
+-legacy text,1
+00123,1
+"'=SUM(1,2)",1
+'@formula,1
+A elbow,1
+a ELBOW,1
+B elbow,1
+Gate,1
+Insulation,1
+Last,1
+na,1
+Nulref,1
+"quote, ""inch""; Ø
+next line",1
+Separate line case,1
+Support,1
+Z elbow,1
+TOTAL,30

@@ -1,0 +1,42 @@
+<RibbonControl x:Uid="PipingToolsRibbon"
+    xmlns="clr-namespace:Autodesk.Windows;assembly=AdWindows"
+    xmlns:local="clr-namespace:Autodesk.Navisworks.Gui.Roamer.AIRLook;assembly=navisworks.gui.roamer"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <RibbonTab Id="ID_PipingToolsTab" KeyTip="PT">
+    <RibbonPanel x:Uid="PT_PanelLines">
+      <RibbonPanelSource x:Uid="PT_PanelLinesSrc" KeyTip="L" Title="Line List">
+        <local:NWRibbonButton x:Uid="B_LineBrowser" Id="PT_LineBrowser" Size="Large" ShowText="True" Orientation="Vertical" KeyTip="L"/>
+        <local:NWRibbonButton x:Uid="B_LineCompare" Id="PT_LineCompare" Size="Large" ShowText="True" Orientation="Vertical" KeyTip="C"/>
+      </RibbonPanelSource>
+    </RibbonPanel>
+    <RibbonPanel x:Uid="PT_PanelSets">
+      <RibbonPanelSource x:Uid="PT_PanelSetsSrc" KeyTip="S" Title="Properties">
+        <local:NWRibbonButton x:Uid="B_PropExport" Id="PT_PropExport" Size="Large" ShowText="True" Orientation="Vertical" KeyTip="E"/>
+      </RibbonPanelSource>
+    </RibbonPanel>
+    <RibbonPanel x:Uid="PT_PanelCheck">
+      <RibbonPanelSource x:Uid="PT_PanelCheckSrc" KeyTip="K" Title="Checks">
+        <local:NWRibbonButton x:Uid="B_ModelCheck" Id="PT_ModelCheck" Size="Large" ShowText="True" Orientation="Vertical" KeyTip="M"/>
+        <local:NWRibbonButton x:Uid="B_SpecBore" Id="PT_SpecBore" Size="Large" ShowText="True" Orientation="Vertical" KeyTip="P"/>
+      </RibbonPanelSource>
+    </RibbonPanel>
+    <RibbonPanel x:Uid="PT_PanelClash">
+      <RibbonPanelSource x:Uid="PT_PanelClashSrc" KeyTip="C" Title="Clash">
+        <local:NWRibbonButton x:Uid="B_ClashExport" Id="PT_ClashExport" Size="Large" ShowText="True" Orientation="Vertical" KeyTip="X"/>
+        <local:NWRibbonButton x:Uid="B_ClashViews" Id="PT_ClashViews" Size="Large" ShowText="True" Orientation="Vertical" KeyTip="V"/>
+      </RibbonPanelSource>
+    </RibbonPanel>
+    <RibbonPanel x:Uid="PT_PanelVisual">
+      <RibbonPanelSource x:Uid="PT_PanelVisualSrc" KeyTip="V" Title="Visual">
+        <local:NWRibbonButton x:Uid="B_ColourBy" Id="PT_ColourBy" Size="Large" ShowText="True" Orientation="Vertical" KeyTip="O"/>
+        <local:NWRibbonButton x:Uid="B_ResetColours" Id="PT_ResetColours" Size="Standard" ShowText="True" Orientation="Horizontal" KeyTip="R"/>
+      </RibbonPanelSource>
+    </RibbonPanel>
+    <RibbonPanel x:Uid="PT_PanelHelp">
+      <RibbonPanelSource x:Uid="PT_PanelHelpSrc" KeyTip="H" Title="Help">
+        <local:NWRibbonButton x:Uid="B_Pane" Id="PT_Pane" Size="Large" ShowText="True" Orientation="Vertical" KeyTip="D"/>
+        <local:NWRibbonButton x:Uid="B_Launcher" Id="PT_Launcher" Size="Large" ShowText="True" Orientation="Vertical" KeyTip="A"/>
+      </RibbonPanelSource>
+    </RibbonPanel>
+  </RibbonTab>
+</RibbonControl>

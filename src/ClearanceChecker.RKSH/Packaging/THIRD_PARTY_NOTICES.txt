@@ -1,0 +1,10 @@
+DocumentFormat.OpenXml 2.12.3 (Microsoft / .NET Foundation contributors)
+MIT license: see OpenXml-LICENSE.txt supplied with this package.
+https://github.com/dotnet/Open-XML-SDK
+NuGet archive SHA256: 6F30D2FDD8ED92255765BF9F9A387E0623CD353F9E42AE69046390C416F9EFD4
+
+PipingTools.dll: existing RKSH Piping Tools shared framework, supplied as a product dependency.
+ClearanceChecker.Core.dll / ClearanceChecker.RKSH.dll: RKSH Clearance Checker 1.1.0.0.
+Product/shared code distribution terms are controlled by RKSH.
+
+Autodesk Navisworks is a separately licensed Autodesk product. No Autodesk assemblies or sample models are included.

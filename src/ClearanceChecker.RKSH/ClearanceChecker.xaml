@@ -1,0 +1,3 @@
+<RibbonControl x:Uid="ClearanceCheckerRibbon" xmlns="clr-namespace:Autodesk.Windows;assembly=AdWindows" xmlns:local="clr-namespace:Autodesk.Navisworks.Gui.Roamer.AIRLook;assembly=navisworks.gui.roamer" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <RibbonTab Id="ID_PipingToolsTab" KeyTip="PT"><RibbonPanel x:Uid="CC_Panel"><RibbonPanelSource x:Uid="CC_Source" KeyTip="CC" Title="Clearance"><local:NWRibbonButton x:Uid="CC_Button" Id="CC_Show" Size="Large" ShowText="True" Orientation="Vertical" KeyTip="CC"/></RibbonPanelSource></RibbonPanel></RibbonTab>
+</RibbonControl>

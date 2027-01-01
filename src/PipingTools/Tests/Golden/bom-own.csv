@@ -1,0 +1,12 @@
+AVEVA : PSPE,AVEVA : BORE,Count,Sum of Test : Amount
+(blank),(blank),9,24.75
+(blank),0,1,2.75
+(blank),0mm,1,2.75
+(blank),100,2,-0.75
+(blank),150,2,2.75
+(blank),20,3,8.25
+(blank),50,1,2.75
+(blank),80,8,22
+(blank),unknown,1,2.75
+(blank),unset,2,5.5
+TOTAL,,30,73.5

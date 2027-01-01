@@ -1,0 +1,3 @@
+# Golden byte comparisons include Windows CRLF and the UTF-8 BOM on every checkout.
+Golden/*.csv -text whitespace=cr-at-eol
+*.cs text eol=lf

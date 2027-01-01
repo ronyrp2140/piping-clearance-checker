@@ -1,0 +1,18 @@
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props"/>
+  <PropertyGroup><Configuration Condition="'$(Configuration)' == ''">Release</Configuration><Platform Condition="'$(Platform)' == ''">x64</Platform><OutputType>Library</OutputType><AssemblyName>ClearanceChecker.RKSH</AssemblyName><TargetFrameworkVersion>v4.8</TargetFrameworkVersion><PlatformTarget>x64</PlatformTarget><LangVersion>8.0</LangVersion><FrameworkPathOverride>C:\Windows\Microsoft.NET\Framework64\v4.0.30319</FrameworkPathOverride><OutputPath Condition="'$(OutputPath)' == ''">bin\x64\Release\</OutputPath><Optimize>true</Optimize><Deterministic>true</Deterministic><TreatWarningsAsErrors>true</TreatWarningsAsErrors></PropertyGroup>
+  <Import Project="..\Navisworks.Years.props" />
+  <ItemGroup><Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Data"/><Reference Include="System.Drawing"/><Reference Include="System.Windows.Forms"/><Reference Include="System.Web.Extensions"/>
+    <Reference Include="Autodesk.Navisworks.Api"><HintPath>$(NavisworksInstall)\Autodesk.Navisworks.Api.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Autodesk.Navisworks.Clash"><HintPath>$(NavisworksInstall)\Autodesk.Navisworks.Clash.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Autodesk.Navisworks.ComApi"><HintPath>$(NavisworksInstall)\Autodesk.Navisworks.ComApi.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Autodesk.Navisworks.Interop.ComApi"><HintPath>$(NavisworksInstall)\Autodesk.Navisworks.Interop.ComApi.dll</HintPath><Private>false</Private></Reference>
+    <ProjectReference Include="..\PipingTools\PipingTools.csproj"><Name>PipingTools</Name><Private>true</Private></ProjectReference>
+    <ProjectReference Include="..\ClearanceChecker.Core\ClearanceChecker.Core.csproj"><Name>ClearanceChecker.Core</Name><Private>true</Private></ProjectReference>
+    <Compile Include="*.cs"/>
+    <Content Include="ClearanceChecker.xaml"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="ClearanceChecker.preset.json"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="icons\*.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+  </ItemGroup><Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>
+

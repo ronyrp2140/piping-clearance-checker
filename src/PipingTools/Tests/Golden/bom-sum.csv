@@ -1,0 +1,22 @@
+Line No (auto),AVEVA : TYPE,AVEVA : HBOR,Count,Sum of Test : Amount
+(blank),(blank),(blank),1,2.75
+(blank),PCOM,(blank),1,2.75
+a-10,ATTA,150,1,2.75
+a-10,BRAN,150,1,2.75
+a-10,COUP,150,1,2.75
+a-10,ELBO,150,4,8.75
+A-10,elbo,150,1,2.75
+A-10,FLAN,150,1,2.75
+a-10,REDU,150,1,2.75
+a-10,TEE,150,1,2.75
+a-10,TUBE,150,2,2.75
+a-10,UNIO,150,1,2.75
+a-10,VALV,150,6,16.5
+fallback-line,CAP,(blank),1,2.75
+Z-20,PCOM,80mm,2,5.5
+Z-20,PIPE SEGMENT,80mm,1,2.75
+Z-20,TUBE,80mm,1,2.75
+Z-20,TUBI,80mm,1,2.75
+Z-20,VALV,80,1,2.75
+Z-20,VALV,80mm,1,-1.25
+TOTAL,,,30,73.5
